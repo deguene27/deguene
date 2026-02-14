@@ -1,0 +1,181 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Deguene Kandji | Portfolio</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'senegal-green': '#00853f',
+            'senegal-gold': '#fcd116',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased">
+
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white shadow-md">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-senegal-green">Deguene<span class="text-senegal-gold">.</span></h1>
+
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#accueil" class="hover:text-senegal-green transition">Accueil</a>
+        <a href="#apropos" class="hover:text-senegal-green transition">À propos</a>
+        <a href="#competences" class="hover:text-senegal-green transition">Compétences</a>
+        <a href="#projets" class="hover:text-senegal-green transition">Projets</a>
+        <a href="#contact" class="hover:text-senegal-green transition">Contact</a>
+      </div>
+
+      <button id="mobile-menu-btn" class="md:hidden text-2xl text-gray-700">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md">
+      <div class="flex flex-col items-center py-6 gap-6 text-lg">
+        <a href="#accueil" class="hover:text-senegal-green">Accueil</a>
+        <a href="#apropos" class="hover:text-senegal-green">À propos</a>
+        <a href="#competences" class="hover:text-senegal-green">Compétences</a>
+        <a href="#projets" class="hover:text-senegal-green">Projets</a>
+        <a href="#contact" class="hover:text-senegal-green">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <section id="accueil" class="min-h-screen flex items-center justify-center bg-gradient-to-b from-gray-900 to-gray-800 text-white">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-5xl md:text-7xl font-bold mb-4">Deguene Kandji</h2>
+      <p class="text-2xl md:text-4xl mb-6">Étudiante en 2ᵉ année Informatique</p>
+      <p class="text-xl md:text-2xl mb-10 opacity-90">UNI-PRO • Dakar, Sénégal</p>
+
+      <div class="flex flex-col sm:flex-row justify-center gap-6">
+        <a href="#projets" class="bg-senegal-green hover:bg-green-700 px-10 py-5 rounded-full font-medium transition text-lg">Voir mes projets</a>
+        <a href="#contact" class="border-2 border-white hover:bg-white hover:text-gray-900 px-10 py-5 rounded-full font-medium transition text-lg">Me contacter</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="apropos" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <div class="max-w-3xl mx-auto text-center md:text-left">
+        <h3 class="text-4xl md:text-5xl font-bold mb-8 text-senegal-green">Bonjour, je suis Deguene</h3>
+        <p class="text-lg leading-relaxed mb-6">
+          Étudiante sénégalaise en <strong>2ᵉ année d’Informatique</strong> à l’<strong>UNI-PRO</strong> de Dakar.
+        </p>
+        <p class="text-lg leading-relaxed mb-8">
+          Passionnée par le développement web, j’aime créer des interfaces modernes, claires et accessibles. 
+          Je combine créativité et rigueur technique pour concevoir des expériences utilisateur agréables.
+        </p>
+        <div class="flex flex-wrap gap-10 justify-center md:justify-start">
+          <div>
+            <p class="font-semibold text-senegal-green">Localisation</p>
+            <p class="text-gray-600">Dakar, Sénégal</p>
+          </div>
+          <div>
+            <p class="font-semibold text-senegal-green">Disponibilité</p>
+            <p class="text-gray-600">Stages • Projets • Freelance</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="competences" class="py-20 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-4xl md:text-5xl font-bold text-center mb-16">Compétences</h3>
+      <div class="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-8">
+        <div class="bg-white p-10 rounded-2xl shadow hover:shadow-xl transition text-center">
+          <i class="fa-brands fa-html5 text-6xl text-orange-600 mb-4"></i>
+          <p class="font-semibold text-xl">HTML</p>
+        </div>
+        <div class="bg-white p-10 rounded-2xl shadow hover:shadow-xl transition text-center">
+          <i class="fa-brands fa-css3-alt text-6xl text-blue-600 mb-4"></i>
+          <p class="font-semibold text-xl">CSS</p>
+        </div>
+        <div class="bg-white p-10 rounded-2xl shadow hover:shadow-xl transition text-center">
+          <i class="fa-brands fa-python text-6xl text-yellow-500 mb-4"></i>
+          <p class="font-semibold text-xl">Python</p>
+        </div>
+        <div class="bg-white p-10 rounded-2xl shadow hover:shadow-xl transition text-center">
+          <i class="fa-brands fa-java text-6xl text-red-600 mb-4"></i>
+          <p class="font-semibold text-xl">Java</p>
+        </div>
+        <div class="bg-white p-10 rounded-2xl shadow hover:shadow-xl transition text-center">
+          <i class="fa-solid fa-terminal text-6xl text-gray-700 mb-4"></i>
+          <p class="font-semibold text-xl">Développement Web</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="projets" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-4xl md:text-5xl font-bold text-center mb-16">Mon Projet</h3>
+
+      <div class="grid md:grid-cols-2 gap-12">
+
+        <div class="bg-gray-50 rounded-3xl overflow-hidden shadow-lg hover:shadow-2xl transition">
+          <div class="relative">
+            <img src="https://images.unsplash.com/photo-1517248135467-2c7ed3ab7229?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Restaurant" class="w-full h-64 object-cover">
+            <div class="absolute inset-0 bg-gradient-to-t from-black/70 to-transparent"></div>
+            <div class="absolute bottom-6 left-6 text-white">
+              <h4 class="text-3xl font-bold">Teranga Restaurant</h4>
+              <p class="text-lg opacity-90">Site vitrine restaurant</p>
+              <img src="restaurant.png" alt="" width="100%">
+            </div>
+          </div>
+          <div class="p-8">
+            <p class="text-gray-700 mb-6">
+              Site responsive pour un restaurant traditionnel sénégalais avec menu interactif, galerie photos et formulaire de réservation.
+            </p>
+            <div class="flex flex-wrap gap-3">
+              <span class="px-4 py-1 bg-green-100 text-green-800 rounded-full text-sm">HTML</span>
+              <span class="px-4 py-1 bg-green-100 text-green-800 rounded-full text-sm">Tailwind</span>
+              <span class="px-4 py-1 bg-green-100 text-green-800 rounded-full text-sm">JavaScript</span> <br><br>
+            </div>
+                          <a href="projet/rs.html" style="color: rgb(255, 115, 0); "> <strong>visiter le site</strong></a>
+
+          </div>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section id="contact" class="py-20 bg-senegal-green text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h3 class="text-4xl md:text-5xl font-bold mb-8">Contactez-moi</h3>
+      <p class="text-xl mb-10">Ouverte aux opportunités de stage, projets et collaborations</p>
+
+      <div class="bg-white/15 backdrop-blur-sm rounded-3xl p-10 max-w-lg mx-auto">
+        <a href="mailto:deguenekandji01@gmail.com" class="block text-2xl font-medium hover:underline mb-10">
+          deguenekandji01@gmail.com
+        </a>
+
+        <div class="flex justify-center gap-10 text-4xl">
+          <a href="#" class="hover:text-senegal-gold transition"><i class="fa-brands fa-linkedin"></i></a>
+          <a href="#" class="hover:text-senegal-gold transition"><i class="fa-brands fa-github"></i></a>
+          <a href="#" class="hover:text-senegal-gold transition"><i class="fa-brands fa-instagram"></i></a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-white py-10">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <p>© 2025 Deguene Kandji – Étudiante en Informatique – UNI-PRO Dakar</p>
+    </div>
+  </footer>
+
+  <script src="script.ts" type="module"></script>
+</body>

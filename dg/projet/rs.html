@@ -1,0 +1,278 @@
+<!DOCTYPE html>
+<html lang="fr" class="scroll-smooth">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Teranga Restaurant | Cuisine Traditionnelle Sénégalaise</title>
+
+  <script src="https://cdn.tailwindcss.com"></script>
+
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" integrity="sha512-SnH5WK+bZxgPHs44uWIX+LLJAJ9/2PkPKZ5QiAj6Ta86w+fsb2TkcmfRyVX3pBnMFcV7oQPJkl9QevSCWr3W6A==" crossorigin="anonymous" referrerpolicy="no-referrer" />
+
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            'senegal-green': '#00853f',
+            'senegal-gold': '#fcd116',
+          }
+        }
+      }
+    }
+  </script>
+</head>
+<body class="bg-gray-50 text-gray-900 antialiased">
+
+  <nav class="fixed top-0 left-0 right-0 z-50 bg-white shadow-md">
+    <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+      <h1 class="text-2xl font-bold text-senegal-green">Teranga<span class="text-senegal-gold">.</span> Restaurant</h1>
+
+      <div class="hidden md:flex items-center gap-8">
+        <a href="#accueil" class="hover:text-senegal-green transition">Accueil</a>
+        <a href="#apropos" class="hover:text-senegal-green transition">À propos</a>
+        <a href="#menu" class="hover:text-senegal-green transition">Menu</a>
+        <a href="#galerie" class="hover:text-senegal-green transition">Galerie</a>
+        <a href="#reservation" class="hover:text-senegal-green transition">Réservation</a>
+        <a href="#contact" class="hover:text-senegal-green transition">Contact</a>
+      </div>
+
+      <button id="mobile-menu-btn" class="md:hidden text-2xl text-gray-700">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+
+    <div id="mobile-menu" class="hidden md:hidden bg-white shadow-md">
+      <div class="flex flex-col items-center py-6 gap-6 text-lg">
+        <a href="#accueil" class="hover:text-senegal-green">Accueil</a>
+        <a href="#apropos" class="hover:text-senegal-green">À propos</a>
+        <a href="#menu" class="hover:text-senegal-green">Menu</a>
+        <a href="#galerie" class="hover:text-senegal-green">Galerie</a>
+        <a href="#reservation" class="hover:text-senegal-green">Réservation</a>
+        <a href="#contact" class="hover:text-senegal-green">Contact</a>
+      </div>
+    </div>
+  </nav>
+
+  <section id="accueil" class="min-h-screen flex items-center justify-center bg-gradient-to-b from-senegal-green to-senegal-gold text-white">
+    <div class="max-w-5xl mx-auto px-6 text-center">
+      <h2 class="text-5xl md:text-7xl font-bold mb-4">Bienvenue chez Teranga</h2>
+      <p class="text-2xl md:text-4xl mb-6">Découvrez la cuisine sénégalaise authentique à Dakar</p>
+      <p class="text-xl md:text-2xl mb-10 opacity-90">Teranga, l'hospitalité à la sénégalaise</p>
+
+      <div class="flex flex-col sm:flex-row justify-center gap-6">
+        <a href="#menu" class="bg-white text-senegal-green hover:bg-gray-100 px-10 py-5 rounded-full font-medium transition text-lg">Voir le menu</a>
+        <a href="#reservation" class="border-2 border-white hover:bg-white hover:text-senegal-green px-10 py-5 rounded-full font-medium transition text-lg">Réserver une table</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="apropos" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-4xl md:text-5xl font-bold text-center mb-16 text-senegal-green">À propos de Teranga</h3>
+      <div class="grid md:grid-cols-2 gap-12 items-center">
+        <img src="https://senegal-suites.com/wp-content/uploads/2025/10/thiebou-dieune-1-1024x768.webp" alt="Thiéboudienne traditionnel" class="rounded-2xl shadow-2xl w-full object-cover aspect-[4/3]">
+        <div>
+          <p class="text-lg leading-relaxed mb-6">
+            Teranga Restaurant incarne l'esprit de l'hospitalité sénégalaise ("teranga") à travers une cuisine traditionnelle authentique. Situé au cœur de Dakar, nous proposons des plats emblématiques comme le thiéboudienne, le yassa et le mafé, préparés avec des ingrédients frais et locaux.
+          </p>
+          <p class="text-lg leading-relaxed mb-8">
+            Notre équipe passionnée vous accueille dans un cadre chaleureux inspiré des traditions wolof, avec une touche moderne. Ouvert tous les jours pour déjeuner et dîner.
+          </p>
+          <div class="flex flex-wrap gap-10">
+            <div>
+              <p class="font-semibold text-senegal-green">Adresse</p>
+              <p class="text-gray-600">Plateau, Dakar, Sénégal</p>
+            </div>
+            <div>
+              <p class="font-semibold text-senegal-green">Horaires</p>
+              <p class="text-gray-600">Lun-Dim: 12h-15h & 19h-23h</p>
+            </div>
+            <div>
+              <p class="font-semibold text-senegal-green">Téléphone</p>
+              <p class="text-gray-600">+221 77 152 90 18</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="menu" class="py-20 bg-gray-100">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-4xl md:text-5xl font-bold text-center mb-16 text-senegal-green">Notre Menu</h3>
+      
+      <div class="flex justify-center gap-4 mb-8">
+        <button onclick="filterMenu('all')" class="px-6 py-2 bg-senegal-green text-white rounded-full hover:bg-green-700">Tous</button>
+        <button onclick="filterMenu('entrees')" class="px-6 py-2 bg-senegal-green text-white rounded-full hover:bg-green-700">Entrées</button>
+        <button onclick="filterMenu('plats')" class="px-6 py-2 bg-senegal-green text-white rounded-full hover:bg-green-700">Plats</button>
+        <button onclick="filterMenu('desserts')" class="px-6 py-2 bg-senegal-green text-white rounded-full hover:bg-green-700">Desserts</button>
+        <button onclick="filterMenu('boissons')" class="px-6 py-2 bg-senegal-green text-white rounded-full hover:bg-green-700">Boissons</button>
+      </div>
+
+      <div id="menu-items" class="grid md:grid-cols-2 lg:grid-cols-3 gap-8">
+        <div class="menu-item entrees bg-white p-6 rounded-2xl shadow hover:shadow-xl transition">
+          <h4 class="text-2xl font-bold mb-2">Fataya</h4>
+          <p class="text-gray-600 mb-4">Beignets farcis à la viande hachée, oignons et épices. Ingrédients: Farine, bœuf, ail, piment.</p>
+          <p class="font-semibold text-senegal-gold">3 000 FCFA</p>
+        </div>
+        <div class="menu-item entrees bg-white p-6 rounded-2xl shadow hover:shadow-xl transition">
+          <h4 class="text-2xl font-bold mb-2">Accra</h4>
+          <p class="text-gray-600 mb-4">Beignets de niébé frits, servis avec sauce piquante. Ingrédients: Haricots, oignons, piment.</p>
+          <p class="font-semibold text-senegal-gold">2 500 FCFA</p>
+        </div>
+
+        <div class="menu-item plats bg-white p-6 rounded-2xl shadow hover:shadow-xl transition">
+          <h4 class="text-2xl font-bold mb-2">Thiéboudienne</h4>
+          <p class="text-gray-600 mb-4">Riz rouge au poisson, légumes (carottes, chou, manioc) et sauce tomate. Plat national sénégalais.</p>
+          <p class="font-semibold text-senegal-gold">5 000 FCFA</p>
+        </div>
+        <div class="menu-item plats bg-white p-6 rounded-2xl shadow hover:shadow-xl transition">
+          <h4 class="text-2xl font-bold mb-2">Yassa Poulet</h4>
+          <p class="text-gray-600 mb-4">Poulet mariné aux oignons, citron et moutarde, grillé et servi avec riz. Ingrédients: Poulet, oignons, citron.</p>
+          <p class="font-semibold text-senegal-gold">4 500 FCFA</p>
+        </div>
+        <div class="menu-item plats bg-white p-6 rounded-2xl shadow hover:shadow-xl transition">
+          <h4 class="text-2xl font-bold mb-2">Mafé</h4>
+          <p class="text-gray-600 mb-4">Ragoût de viande (bœuf ou poulet) à la pâte d'arachide, servi avec riz. Ingrédients: Viande, arachides, tomates.</p>
+          <p class="font-semibold text-senegal-gold">4 000 FCFA</p>
+        </div>
+
+        <div class="menu-item desserts bg-white p-6 rounded-2xl shadow hover:shadow-xl transition">
+          <h4 class="text-2xl font-bold mb-2">Thiéré</h4>
+          <p class="text-gray-600 mb-4">Couscous sucré aux raisins et lait caillé. Ingrédients: Semoule, raisins, sucre.</p>
+          <p class="font-semibold text-senegal-gold">2 000 FCFA</p>
+        </div>
+        <div class="menu-item desserts bg-white p-6 rounded-2xl shadow hover:shadow-xl transition">
+          <h4 class="text-2xl font-bold mb-2">Beignets de Banane</h4>
+          <p class="text-gray-600 mb-4">Bananes frites enrobées de pâte sucrée. Ingrédients: Bananes, farine, sucre.</p>
+          <p class="font-semibold text-senegal-gold">1 500 FCFA</p>
+        </div>
+
+        <div class="menu-item boissons bg-white p-6 rounded-2xl shadow hover:shadow-xl transition">
+          <h4 class="text-2xl font-bold mb-2">Bissap</h4>
+          <p class="text-gray-600 mb-4">Jus d'hibiscus frais, sucré et rafraîchissant. Ingrédients: Hibiscus, sucre, menthe.</p>
+          <p class="font-semibold text-senegal-gold">1 000 FCFA</p>
+        </div>
+        <div class="menu-item boissons bg-white p-6 rounded-2xl shadow hover:shadow-xl transition">
+          <h4 class="text-2xl font-bold mb-2">Bouye</h4>
+          <p class="text-gray-600 mb-4">Jus de baobab naturel, riche en vitamines. Ingrédients: Fruit de baobab, eau, sucre.</p>
+          <p class="font-semibold text-senegal-gold">1 200 FCFA</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="galerie" class="py-20 bg-white">
+    <div class="max-w-6xl mx-auto px-6">
+      <h3 class="text-4xl md:text-5xl font-bold text-center mb-16 text-senegal-green">Galerie Photos</h3>
+      <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-6">
+        <img src="https://senegal-suites.com/wp-content/uploads/2025/10/thiebou-dieune-1-1024x768.webp" alt="Thiéboudienne" class="rounded-2xl shadow-2xl w-full object-cover aspect-square">
+        <img src="https://thewanderingafro.com/wp-content/uploads/2024/02/keesha-s-kitchen-jvFeJhQ6Xsk-unsplash-768x512.jpg" alt="Yassa" class="rounded-2xl shadow-2xl w-full object-cover aspect-square">
+        <img src="https://i0.wp.com/www.senegal-shuttle.com/wp-content/uploads/2023/10/plat-senegalais.png?fit=2240%2C1260&ssl=1" alt="Mafé" class="rounded-2xl shadow-2xl w-full object-cover aspect-square">
+        <img src="https://www.saveur.com/uploads/2019/03/18/SYD7MRC3OIKSQHT2W6FMM7EKDY.jpg?auto=webp" alt="Repas partagé" class="rounded-2xl shadow-2xl w-full object-cover aspect-square">
+        <img src="https://substackcdn.com/image/fetch/w_1200,h_675,c_fill,f_jpg,q_auto:good,fl_progressive:steep,g_auto/https%3A%2F%2Fsubstack-post-media.s3.amazonaws.com%2Fpublic%2Fimages%2F11af9e6c-c841-4e69-b4e1-4a31777650d4_4032x3024.jpeg" alt="Plat sénégalais" class="rounded-2xl shadow-2xl w-full object-cover aspect-square">
+        <img src="https://images.unsplash.com/photo-1517248135467-2c7ed3ab7229?ixlib=rb-4.0.3&auto=format&fit=crop&w=800&q=80" alt="Ambiance restaurant" class="rounded-2xl shadow-2xl w-full object-cover aspect-square">
+      </div>
+    </div>
+  </section>
+
+  <section id="reservation" class="py-20 bg-gray-100">
+    <div class="max-w-4xl mx-auto px-6">
+      <h3 class="text-4xl md:text-5xl font-bold text-center mb-16 text-senegal-green">Réserver une Table</h3>
+      <form id="reservation-form" class="bg-white p-8 rounded-3xl shadow-lg">
+        <div class="grid md:grid-cols-2 gap-6 mb-6">
+          <div>
+            <label class="block font-semibold mb-2">Nom</label>
+            <input type="text" required class="w-full px-4 py-3 border rounded-lg">
+          </div>
+          <div>
+            <label class="block font-semibold mb-2">Email</label>
+            <input type="email" required class="w-full px-4 py-3 border rounded-lg">
+          </div>
+        </div>
+        <div class="grid md:grid-cols-2 gap-6 mb-6">
+          <div>
+            <label class="block font-semibold mb-2">Date</label>
+            <input type="date" required min="2026-02-15" class="w-full px-4 py-3 border rounded-lg">
+          </div>
+          <div>
+            <label class="block font-semibold mb-2">Heure</label>
+            <input type="time" required class="w-full px-4 py-3 border rounded-lg">
+          </div>
+        </div>
+        <div class="mb-6">
+          <label class="block font-semibold mb-2">Nombre de personnes</label>
+          <select required class="w-full px-4 py-3 border rounded-lg">
+            <option>1</option>
+            <option>2</option>
+            <option>3</option>
+            <option>4</option>
+            <option>5+</option>
+          </select>
+        </div>
+        <div class="mb-6">
+          <label class="block font-semibold mb-2">Message (optionnel)</label>
+          <textarea class="w-full px-4 py-3 border rounded-lg" rows="4"></textarea>
+        </div>
+        <button type="submit" class="w-full bg-senegal-green text-white px-10 py-5 rounded-full font-medium hover:bg-green-700 transition">Envoyer la réservation</button>
+      </form>
+    </div>
+  </section>
+
+  <section id="contact" class="py-20 bg-senegal-green text-white">
+    <div class="max-w-4xl mx-auto px-6 text-center">
+      <h3 class="text-4xl md:text-5xl font-bold mb-8">Nous Contacter</h3>
+      <p class="text-xl mb-10">Venez nous rendre visite ou contactez-nous pour toute question</p>
+
+      <div class="bg-white/15 backdrop-blur-sm rounded-3xl p-10 max-w-lg mx-auto mb-10">
+        <p class="text-2xl font-medium mb-4">Adresse: Plateau, Dakar, Sénégal</p>
+        <p class="text-2xl font-medium mb-4">Téléphone: +221 77 123 45 67</p>
+        <a href="mailto:info@teranga-restaurant.sn" class="block text-2xl font-medium hover:underline mb-10">info@teranga-restaurant.sn</a>
+
+        <div class="flex justify-center gap-10 text-4xl">
+          <a href="#" class="hover:text-senegal-gold transition"><i class="fa-brands fa-facebook"></i></a>
+          <a href="#" class="hover:text-senegal-gold transition"><i class="fa-brands fa-instagram"></i></a>
+          <a href="#" class="hover:text-senegal-gold transition"><i class="fa-brands fa-whatsapp"></i></a>
+        </div>
+      </div>
+
+      <div class="h-64 bg-gray-300 rounded-2xl flex items-center justify-center">
+        <p>Carte Google Maps (intégrez via iframe en production)</p>
+      </div>
+    </div>
+  </section>
+
+  <footer class="bg-gray-900 text-white py-10">
+    <div class="max-w-6xl mx-auto px-6 text-center">
+      <p>© 2026 Teranga Restaurant – Cuisine Sénégalaise Authentique – Dakar</p>
+    </div>
+  </footer>
+
+  <script>
+    const btn = document.getElementById('mobile-menu-btn');
+    const menu = document.getElementById('mobile-menu');
+    btn.addEventListener('click', () => {
+      menu.classList.toggle('hidden');
+    });
+
+    function filterMenu(category) {
+      const items = document.querySelectorAll('.menu-item');
+      items.forEach(item => {
+        if (category === 'all' || item.classList.contains(category)) {
+          item.style.display = 'block';
+        } else {
+          item.style.display = 'none';
+        }
+      });
+    }
+
+    const form = document.getElementById('reservation-form');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      alert('Réservation envoyée ! Merci pour votre demande.');
+      form.reset();
+    });
+  </script>
+</body>
+</html>
